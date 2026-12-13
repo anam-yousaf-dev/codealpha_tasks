@@ -1,0 +1,290 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #1e1e2f;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 15px 8%;
+  background: rgba(30, 30, 47, 0.95);
+}
+
+.logo {
+  color: #ff9f43;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.navbar nav a {
+  color: #ffffff;
+  margin-left: 20px;
+  transition: color 0.2s ease;
+}
+
+.navbar nav a:hover {
+  color: #ff9f43;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #2b2b40, #1e1e2f);
+}
+
+.hello {
+  color: #ff9f43;
+  font-size: 1.2rem;
+}
+
+.hero h1 {
+  font-size: 3.2rem;
+}
+
+.hero h2 {
+  font-size: 1.6rem;
+  font-weight: normal;
+  color: #cfcfe6;
+  margin-bottom: 15px;
+}
+
+.tagline {
+  max-width: 500px;
+  color: #b8b8d0;
+  margin-bottom: 25px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.btn {
+  padding: 12px 28px;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn.primary {
+  background: #ff9f43;
+  color: #1e1e2f;
+}
+
+.btn.secondary {
+  border: 2px solid #ff9f43;
+  color: #ff9f43;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+
+/* ---------- Sections ---------- */
+.section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #ff9f43;
+}
+
+.about-text {
+  max-width: 750px;
+  margin: 0 auto 20px;
+  color: #cfcfe6;
+}
+
+/* ---------- Skills ---------- */
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.skill {
+  background: #3d3d5c;
+  padding: 10px 22px;
+  border-radius: 20px;
+  transition: all 0.2s ease;
+}
+
+.skill:hover {
+  background: #ff9f43;
+  color: #1e1e2f;
+  transform: scale(1.08);
+}
+
+/* ---------- Projects ---------- */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #2b2b40;
+  padding: 25px;
+  border-radius: 14px;
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #cfcfe6;
+}
+
+.tech {
+  margin: 12px 0;
+  font-size: 0.9rem;
+  color: #ff9f43;
+}
+
+.card-links a {
+  display: inline-block;
+  margin-right: 15px;
+  color: #ffffff;
+  border-bottom: 2px solid #ff9f43;
+  transition: color 0.2s ease;
+}
+
+.card-links a:hover {
+  color: #ff9f43;
+}
+
+/* ---------- Resume ---------- */
+.resume-list {
+  max-width: 700px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.resume-item {
+  background: #2b2b40;
+  padding: 20px;
+  border-radius: 12px;
+  border-left: 4px solid #ff9f43;
+  text-align: left;
+  transition: transform 0.3s ease;
+}
+
+.resume-item:hover {
+  transform: translateX(8px);
+}
+
+.resume-meta {
+  color: #b8b8d0;
+  font-size: 0.95rem;
+}
+
+/* ---------- Contact ---------- */
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.contact-links a {
+  padding: 12px 28px;
+  border-radius: 25px;
+  background: #3d3d5c;
+  color: #ffffff;
+  transition: all 0.2s ease;
+}
+
+.contact-links a:hover {
+  background: #ff9f43;
+  color: #1e1e2f;
+  transform: translateY(-3px);
+}
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #16162a;
+  color: #8888a8;
+}
+
+/* ---------- Scroll animation ---------- */
+.js-enabled .reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.js-enabled .reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------- Phone ---------- */
+@media (max-width: 600px) {
+  .navbar {
+    justify-content: center;
+  }
+
+  .navbar nav a {
+    margin: 0 10px;
+  }
+
+  .hero h1 {
+    font-size: 2.3rem;
+  }
+
+  .hero h2 {
+    font-size: 1.3rem;
+  }
+}
